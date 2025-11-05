@@ -1,0 +1,18 @@
+Case Description
+Overview: Our Customer Engagement Analysis with SQL and Tableau project offers an exceptional opportunity to enhance and expand your professional portfolio. Your task is to build a three-page dashboard including key metrics and visualizations that aims to show student engagement with the 365 platform and identify critical areas of improvement. 
+
+Objective: The following is a list of the questions we want our dashboard to answer:
+
+Which courses are the most watched by students, and how are they rated?
+How many students register each month, and what fraction are also onboarded?
+How do students engage with the platform (minutes and average minutes watched) based on student type (free-plan or paying)?
+Do students watch more content with time, and does it vary seasonally?
+Which countries have the most students registered, and does this number scale proportionally with the number of minutes watched per country?
+Discuss your findings, uncover valuable insights, and gain meaningful experience working on a real-life database.
+
+Project requirements
+For this Customer Engagement Analysis with SQL and Tableau project, you’ll work with Tableau Public 2022.4 or newer and optionally MySQL Workbench 8.0.
+Project files
+Customer Engagement.twbx – a Tableau workbook containing two pre-loaded data sources
+dashboard_skeleton.pdf – a skeleton of the dashboard containing the names of the charts described in the project
+365_database.sql – Optional: If you fancy a challenge, you can practice your SQL skills by retrieving the pre-loaded Tableau data sources using the provided SQL database
